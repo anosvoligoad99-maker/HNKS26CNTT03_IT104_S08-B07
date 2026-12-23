@@ -70,9 +70,7 @@ h2 {
 }
 
 /* Danh sách sản phẩm làm điểm tựa cho nhãn */
-.product-list {
-  position: relative;
-}
+.product-list {}
 
 /* Thẻ sản phẩm: các thẻ cao bằng nhau cho đều */
 .product-card {
@@ -84,6 +82,7 @@ h2 {
   border-radius: 12px;
   box-shadow: 0 2px 10px rgba(17, 96, 107, 0.18);
   background-color: #ffffff;
+  position: relative;
 }
 
 .product-name {
